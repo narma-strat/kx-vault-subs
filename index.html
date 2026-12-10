@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kX Vault Subscription Form | SYN369</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:ital,wght@0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="#top" class="logo" aria-label="kX Vault">
+      <svg viewBox="0 0 76 53" aria-hidden="true"><rect x="17.5" y="0" width="6" height="33" fill="#19eef6"/><polygon points="22.5,22 33,22 56.5,53 46,53" fill="#19eef6"/><polygon points="41.5,0 50,0 8.5,53 0,53" fill="#fff"/><polygon points="67,0 75.5,0 34,53 25.5,53" fill="#fff"/></svg><span>kX VΛULT</span>
+    </a>
+    <div class="head-right"><span class="head-meta"><b>SUBSCRIPTION FORM</b></span><span class="head-div"></span><img class="syn-logo" alt="SYN369" src="data:image/png;base64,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"></div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container">
+    <span class="eyebrow"><i></i>Subscribe online</span>
+    <h1>kX Vault <span class="grad">Subscription Form</span></h1>
+    <p>Complete the sections below. Your total and payment schedule update as you choose a package, payment mode and add-ons, and your progress is saved in this browser automatically.</p>
+    <nav class="stepper" aria-label="Form sections">
+      <a href="#secA" data-step="A"><b>A</b>Client details</a>
+      <a href="#secB" data-step="B"><b>B</b>Package</a>
+      <a href="#secC" data-step="C"><b>C</b>Billing &amp; users</a>
+      <a href="#secD" data-step="D"><b>D</b>Add-ons</a>
+      <a href="#secPay" data-step="Pay"><b>E</b>Payment schedule</a>
+      <a href="#secE" data-step="E"><b>F</b>Special conditions</a>
+      <a href="#secTerms" data-step="Terms"><b>G</b>Terms of service</a>
+      <a href="#secF" data-step="F"><b>H</b>Acceptance</a>
+    </nav>
+  </div>
+</section>
+
+<main class="container layout">
+  <form id="subForm" novalidate>
+
+    <!-- Office use -->
+    <div class="office">
+      <div class="field"><label for="formRef">Form Ref. No. <span class="tag">SYN369</span></label><input type="text" id="formRef" name="formRef" placeholder="Assigned by SYN369" disabled></div>
+      <div class="field"><label for="clientCode">Client Code <span class="tag">SYN369</span></label><input type="text" id="clientCode" name="clientCode" placeholder="Assigned by SYN369" disabled></div>
+      <div class="field"><label for="formDate">Date</label><input type="date" id="formDate" name="formDate"></div>
+      <p class="hint">Form Ref. No. and Client Code are assigned by SYN369.</p>
+    </div>
+
+    <!-- A -->
+    <section class="card" id="secA">
+      <div class="sec-head"><span class="sec-letter">A</span><div><h2>CLIENT DETAILS</h2><p>Tell us about your organisation.</p></div></div>
+      <div class="grid">
+        <div class="field full"><label class="req" for="companyName">Company name</label><input type="text" id="companyName" name="companyName" required autocomplete="organization"><span class="err">Please enter the company name.</span></div>
+        <div class="field"><label class="req" for="regNo">Company registration no.</label><input type="text" id="regNo" name="regNo" required placeholder="e.g. 202301012345 (1234567-X)"><span class="err">Please enter the registration number.</span></div>
+        <div class="field"><label for="sstNo">SST registration no.</label><input type="text" id="sstNo" name="sstNo" placeholder="If registered"></div>
+        <div class="field"><label class="req" for="bizType">Type of business</label><input type="text" id="bizType" name="bizType" required list="bizTypes" placeholder="e.g. Engineering consultancy"><span class="err">Please enter the type of business.</span>
+          <datalist id="bizTypes"><option value="Engineering consultancy"><option value="Management consultancy"><option value="Architecture"><option value="Quantity surveying"><option value="Environmental consultancy"><option value="IT services"></datalist></div>
+        <div class="field"><label for="website">Company website</label><input type="url" id="website" name="website" placeholder="https://"><span class="err">Please enter a valid URL (starting with https://).</span></div>
+        <div class="field full"><label class="req" for="regAddress">Registered address</label><textarea id="regAddress" name="regAddress" rows="2" required></textarea><span class="err">Please enter the registered address.</span></div>
+        <div class="field full">
+          <label for="billAddress">Billing address (if different)</label>
+          <label class="inline-check"><input type="checkbox" id="sameAddr" name="sameAddr" checked> Same as registered address</label>
+          <textarea id="billAddress" name="billAddress" rows="2" disabled placeholder="Same as registered address"></textarea>
+        </div>
+        <div class="field"><label class="req" for="contactPerson">Contact person</label><input type="text" id="contactPerson" name="contactPerson" required autocomplete="name"><span class="err">Please enter a contact person.</span></div>
+        <div class="field"><label class="req" for="contactDesig">Designation</label><input type="text" id="contactDesig" name="contactDesig" required><span class="err">Please enter a designation.</span></div>
+        <div class="field"><label class="req" for="contactEmail">Contact email</label><input type="email" id="contactEmail" name="contactEmail" required autocomplete="email"><span class="err">Please enter a valid email address.</span></div>
+        <div class="field"><label class="req" for="contactPhone">Contact phone</label><input type="tel" id="contactPhone" name="contactPhone" required placeholder="+60 12-345 6789" pattern="[+0-9 ()\-]{7,20}" autocomplete="tel"><span class="err">Please enter a valid phone number.</span></div>
+        <div class="field"><label for="billContact">Billing contact</label><input type="text" id="billContact" name="billContact"></div>
+        <div class="field"><label for="billEmail">Billing email</label><input type="email" id="billEmail" name="billEmail"><span class="err">Please enter a valid email address.</span></div>
+      </div>
+    </section>
+
+    <div>
+      <!-- B -->
+      <section class="card" id="secB">
+        <div class="sec-head"><span class="sec-letter">B</span><div><h2>SUBSCRIPTION PACKAGE</h2><p>Prices in USD, with MYR at RM 4.00 = USD 1.</p></div></div>
+        <div class="opts" role="radiogroup" aria-label="Package">
+          <label class="opt promo-opt" id="promoOpt" hidden><input type="radio" name="package" value="launch" data-price="250" data-promo="yes" data-min="5" data-max="30"><span class="dot"></span>
+            <span class="o-body">
+              <span class="pr-top">
+                <span class="badge promo">🚀 December launch promo</span>
+                <span class="pr-count">⏳ <strong id="pbDays">—</strong> days left · ends 31 Dec 2026</span>
+              </span>
+              <b>December Launch Promo – Pack #1</b>
+              <small class="pr-sub">Pack #1 (5–30 users) at <strong>50% off for your first 12 months</strong>. Pick how you'd like to pay:</small>
+              <span class="pr-tiles" id="promoTiles"></span>
+              <span class="pr-time">
+                <span class="pr-seg on"><em>Months 1–12</em>December launch promo price</span>
+                <span class="pr-seg"><em>Month 13 onwards</em>Standard price: USD 250 (RM 1,000) / month</span>
+              </span>
+              <span class="pr-gift">🎁 <span><strong>3-month free Aria trial</strong> (until 28 Feb 2027) for 1 user, if you connect your own AI service.</span></span>
+            </span></label>
+          <label class="opt"><input type="radio" name="package" value="pack1" data-price="250" data-min="5" data-max="30"><span class="dot"></span>
+            <span class="o-body"><b>Pack #1</b><small>5–30 users</small></span>
+            <span class="o-price"><b>250</b><small>/ month · RM 1,000</small><span class="badge">Introductory Price</span></span></label>
+          <label class="opt"><input type="radio" name="package" value="pack2" data-price="375" data-min="31" data-max="60"><span class="dot"></span>
+            <span class="o-body"><b>Pack #2</b><small>31–60 users</small></span>
+            <span class="o-price"><b>375</b><small>/ month · RM 1,500</small><span class="badge">Introductory Price</span></span></label>
+          <label class="opt"><input type="radio" name="package" value="enterprise" data-price="" data-min="61" data-max=""><span class="dot"></span>
+            <span class="o-body"><b>Enterprise</b><small>61+ users</small></span>
+            <span class="o-price"><b class="o-custom">Custom</b><small>contact us</small></span></label>
+        </div>
+        <p class="hint">Features for each package are listed at <a href="https://www.kxvault.com" target="_blank" rel="noopener" class="link">www.kxvault.com</a>.</p>
+        <p class="err" id="pkgErr">Please select a package.</p>
+      </section>
+
+      <!-- C: Billing, term and users -->
+      <section class="card" id="secC">
+        <div class="sec-head"><span class="sec-letter">C</span><div><h2>BILLING, TERM AND USERS</h2><p>How you would like to be invoiced.</p></div></div>
+        <div class="promo-strip" id="promoStrip" hidden><span>🚀</span><div><b>December launch promo applied:</b> 50% off Pack #1 for the first 12 months. Pay quarterly for an extra 5% off, or yearly for an extra 10% off.</div></div>
+        <div class="grid">
+          <div class="full">
+            <span class="lbl req">Payment mode</span>
+            <div class="seg" role="radiogroup" aria-label="Payment mode">
+              <label class="opt"><input type="radio" name="payMode" value="Monthly" data-months="1"><span class="dot"></span><span class="o-body"><b>Monthly</b><small class="mode-price" data-mode="Monthly"></small></span></label>
+              <label class="opt"><input type="radio" name="payMode" value="Quarterly" data-months="3"><span class="dot"></span><span class="o-body"><b>Quarterly</b><small class="yr-tag" id="qtrTag" hidden>Extra 5% off</small><small class="mode-price" data-mode="Quarterly"></small></span></label>
+              <label class="opt"><input type="radio" name="payMode" value="Yearly" data-months="12"><span class="dot"></span><span class="o-body"><b>Yearly</b><small class="yr-tag" id="yrTag" hidden>Extra 10% off</small><small class="mode-price" data-mode="Yearly"></small></span></label>
+            </div>
+            <p class="err" id="payErr">Please select a payment mode.</p>
+          </div>
+          <div class="field"><label class="req" for="users">Number of users</label><input type="number" id="users" name="users" min="5" step="1" required placeholder="Select a package first"><span class="err" id="usersErr">Number of users must be within the selected package range.</span><p class="hint" id="usersHint">Within selected package range.</p></div>
+          <div class="field"><label class="req" for="startDate">Start date</label><input type="date" id="startDate" name="startDate" required><span class="err">Please choose a start date.</span><p class="hint" id="renewHint">&nbsp;</p></div>
+          <div class="full note flush"><b>Renewal basis:</b> All subscriptions follow an anniversary renewal basis measured from the Start Date.</div>
+        </div>
+      </section>
+
+      <!-- D: Add-ons -->
+      <section class="card" id="secD">
+        <div class="sec-head"><span class="sec-letter">D</span><div><h2>ADD-ONS</h2><p>Optional. Prices in USD, with MYR at RM 4.00 = USD 1.</p></div></div>
+        <div class="opts">
+          <label class="opt check"><input type="checkbox" name="addon" value="ConnectX Pro" data-price="50"><span class="dot"></span>
+            <span class="o-body"><b>ConnectX Pro</b><small>Built-in AI chat</small></span>
+            <span class="o-price"><b>50</b><small>/ month · RM 200</small></span></label>
+          <label class="opt check"><input type="checkbox" name="addon" value="ConnectX Ultra" data-price="150"><span class="dot"></span>
+            <span class="o-body"><b>ConnectX Ultra</b><small>Built-in AI chat</small></span>
+            <span class="o-price"><b>150</b><small>/ month · RM 600</small></span></label>
+          <label class="opt check" id="ariaOpt" hidden><input type="checkbox" name="addon" value="Aria free trial" data-price="0" id="ariaChk"><span class="dot"></span>
+            <span class="o-body"><b>Aria <span class="badge promo">December promo gift</span></b><small>3-month free trial (until 28 Feb 2027) for 1 user · for clients with their own AI service</small></span>
+            <span class="o-price"><b>Free</b><small>until Feb 2027</small></span></label>
+          <label class="inline-check" id="ariaConfirm" hidden><input type="checkbox" id="ariaOwnAI" name="ariaOwnAI"> We have our own generative AI service to connect to Aria.</label>
+        </div>
+        <div class="note"><b>Note:</b> ConnectX Pro and ConnectX Ultra include a built-in AI chat. As an option, the Client may connect its own generative AI service under a separate subscription held by the Client; third-party AI fees are not included.<span id="ariaNote" hidden><br><br><b>Aria:</b> Officially launches in March 2027. December launch promo sign-ups get a 3-month free trial (until 28 Feb 2027) for 1 user if they connect their own AI service. Pricing from March 2027 will be confirmed before the trial ends.</span></div>
+      </section>
+    </div>
+
+    <!-- E: Payment schedule -->
+    <section class="card" id="secPay">
+      <div class="sec-head"><span class="sec-letter">E</span><div><h2>PAYMENT SCHEDULE</h2><p>When each payment is due, based on your package, billing and add-ons.</p></div></div>
+      <div class="sched" id="schedule"><p class="hint">Select a package in section B to see your payment schedule.</p></div>
+      <div class="pay-note"><span>💳</span><div><b>Online payment is not available yet.</b> SYN369 will email an invoice for each payment, payable within 30 days. Amounts are shown in USD and MYR (RM 4.00 = USD 1) and exclude SST.</div><button type="button" class="btn btn-outline" disabled>Pay online · coming soon</button></div>
+    </section>
+
+    <!-- F: Special conditions -->
+    <section class="card" id="secE">
+      <div class="sec-head"><span class="sec-letter">F</span><div><h2>SPECIAL CONDITIONS (IF APPLICABLE)</h2><p>Leave blank if none.</p></div></div>
+      <div class="approval">
+        <div class="field"><label for="special">Special conditions</label><textarea id="special" name="special" rows="6" maxlength="1500" placeholder="e.g. price commitment, custom storage, service credits…"></textarea><p class="hint"><span id="specialCount">0</span>/1500 · Special conditions are valid only when initialled by an authorised SYN369 representative.</p></div>
+        <div class="approval-box">
+          <h4>SYN369 approval <span class="tag-office">Office use</span></h4>
+          <div class="field"><label for="synInitials">Authorised initials</label><input type="text" id="synInitials" disabled></div>
+          <div class="field"><label for="synApprDate">Date</label><input type="date" id="synApprDate" disabled></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G: Terms of service -->
+    <section class="card" id="secTerms">
+      <div class="sec-head"><span class="sec-letter">G</span><div><h2>kX VAULT TERMS OF SERVICE</h2><p>Please read before signing.</p></div></div>
+      <div class="terms-toolbar">
+        <div><button type="button" class="link-btn" id="expandAll">Expand all</button> · <button type="button" class="link-btn" id="collapseAll">Collapse all</button></div>
+        <input type="text" id="termsSearch" placeholder="Search terms…" aria-label="Search terms">
+      </div>
+      <div id="termsList"></div>
+      <div class="initials-row">
+        <label class="lbl req" for="clientInitials">Client initials</label>
+        <div class="field initials-field"><input type="text" id="clientInitials" name="clientInitials" maxlength="6" required><span class="err">Required.</span></div>
+      </div>
+    </section>
+
+    <!-- H: Acceptance -->
+    <section class="card" id="secF">
+      <div class="sec-head"><span class="sec-letter">H</span><div><h2>ACCEPTANCE</h2><p>By signing below, the Client confirms the details above are correct and agrees to the kX Vault Terms of Service.</p></div></div>
+      <label class="agree" id="agreeBox"><input type="checkbox" id="agree" name="agree"><span>I confirm the details above are correct and agree to the <a href="#secTerms">kX Vault Terms of Service</a> on behalf of the Client.</span></label>
+      <div class="sign-grid">
+        <div class="party">
+          <h4>For the Client</h4>
+          <div class="field"><label class="req" for="signName">Name</label><input type="text" id="signName" name="signName" required><span class="err">Please enter your name.</span></div>
+          <div class="field"><label class="req" for="signDesig">Designation</label><input type="text" id="signDesig" name="signDesig" required><span class="err">Please enter your designation.</span></div>
+          <div class="field"><label class="req" for="signDate">Date</label><input type="date" id="signDate" name="signDate" required><span class="err">Please enter the date.</span></div>
+          <span class="lbl req">Signature</span>
+          <div class="sigpad-wrap" id="sigWrap"><canvas id="sigPad" aria-label="Signature pad"></canvas><span class="ph" id="sigPh">Sign here with your mouse or finger</span></div>
+          <div class="sig-tools"><span id="sigErr">Please sign above.</span><span></span><button type="button" class="link-btn" id="sigClear">Clear signature</button></div>
+          <div class="stamp-drop"><label class="link-btn" for="stamp">+ Upload company stamp</label><input type="file" id="stamp" accept="image/*" hidden><img id="stampImg" alt="" hidden><button type="button" class="link-btn" id="stampClear" hidden>Remove</button></div>
+        </div>
+        <div class="party syn">
+          <h4>For SYN369 (STRAT369 Consulting Sdn. Bhd.) <span class="tag-office">Office use</span></h4>
+          <div class="field"><label>Name</label><input type="text" disabled></div>
+          <div class="field"><label>Designation</label><input type="text" disabled></div>
+          <div class="field"><label>Date</label><input type="date" disabled></div>
+          <span class="lbl">Signature</span>
+          <div class="sigpad-wrap sig-blank"></div>
+        </div>
+      </div>
+    </section>
+  </form>
+
+  <!-- Summary -->
+  <aside class="summary">
+    <div class="card">
+      <h3>Order summary</h3>
+      <p class="sub">USD and MYR (RM 4.00 = USD 1), excluding SST and other applicable taxes.</p>
+      <div class="sum-row"><span>Package</span><b id="sPkg">—</b></div>
+      <div class="sum-row"><span>Add-ons</span><b id="sAdd">None</b></div>
+      <div class="sum-row"><span>Users</span><b id="sUsers">—</b></div>
+      <div class="sum-row"><span>Payment mode</span><b id="sPay">—</b></div>
+      <div class="sum-row"><span>Start date</span><b id="sStart">—</b></div>
+      <div class="sum-row"><span>Monthly rate</span><b id="sMonthly">—</b></div>
+      <div class="sum-row" id="sPromoRow" hidden><span>December launch promo</span><b id="sPromo"></b></div>
+      <div class="sum-row"><span>First 12 months</span><b id="sYear">—</b></div>
+      <div class="sum-total"><small id="sCycleLbl">Amount per invoice</small><b id="sTotal">—</b><span class="myr" id="sTotalMyr"></span><em id="sNote">Select a package and payment mode</em></div>
+      <div class="progress"><div class="bar"><i id="progBar"></i></div><small><span>Completion</span><span id="progTxt">0%</span></small></div>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="submitBtn">Submit subscription</button>
+        <button type="button" class="btn btn-outline" id="printBtn">Print / Save as PDF</button>
+        <button type="button" class="btn btn-ghost" id="resetBtn">Clear form</button>
+      </div>
+      <p class="saved" id="savedMsg"></p>
+    </div>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="container">STRAT369 Consulting Sdn. Bhd. (1181327-K) · Block B-8-3 Setiawalk, Persiaran Wawasan, Pusat Bandar Puchong, 47160 Puchong, Selangor · Tel: 03-8600 0072</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="doneModal" role="dialog" aria-modal="true" aria-labelledby="doneTitle">
+  <div class="card">
+    <div class="tick">✓</div>
+    <h3 id="doneTitle">Thank you for choosing kX Vault!</h3>
+    <p id="doneText">Our team will reach out to you shortly to arrange setup, onboarding and billing.</p>
+    <div class="next-steps">
+      <span><i>1</i><b>Setup</b><small>Your kX Vault workspace</small></span>
+      <span><i>2</i><b>Onboarding</b><small>Getting your team started</small></span>
+      <span><i>3</i><b>Billing</b><small>Invoices as per your schedule</small></span>
+    </div>
+    <div class="row">
+      <button type="button" class="btn btn-primary" id="closeModal">Done</button>
+      <button type="button" class="btn btn-outline" id="dlPdf">Save a copy (PDF)</button>
+      <button type="button" class="btn btn-ghost" id="dlJson" hidden>Download data (JSON)</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const form = $('#subForm');
+  const STORE = 'kxvault-subscription-draft';
+  const today = new Date().toISOString().slice(0, 10);
+
+  /* ---------- Launch promo settings ---------- */
+  const FX = 4;                                        // RM per USD
+  const PROMO_PCT = 0.5;                               // 50% off Pack #1 for first 12 months
+  const ANNUAL_PCT = 0.1;                              // extra 10% off when paying yearly
+  const QUARTER_PCT = 0.05;                            // extra 5% off when paying quarterly
+  const EXTRA = { Monthly: 0, Quarterly: QUARTER_PCT, Yearly: ANNUAL_PCT }; // extra promo discount by payment mode
+  const PROMO_END = new Date(2026, 11, 31, 23, 59, 59); // sign up by 31 Dec 2026
+  const PROMO_ON = new Date() <= PROMO_END;
+  const ARIA_END = new Date(2027, 1, 28);              // Aria free trial ends 28 Feb 2027
+
+  /* ---------- Terms of Service ---------- */
+  const TERMS = [
+    ['Agreement', 'These Terms of Service (“Terms”), the Subscription Form and any Special Conditions initialled by an authorised SYN369 representative form the agreement between STRAT369 Consulting Sdn. Bhd. (1181327-K), trading as SYN369 (“SYN369”, “we”), and the Client named in the Subscription Form. If they conflict, the Special Conditions prevail, then the Subscription Form, then these Terms.'],
+    ['The Service', 'kX Vault is a cloud-based software-as-a-service platform. The features of each package are as described at www.kxvault.com at the time of subscription. We may improve, add or change features from time to time, but will not materially reduce the core functions of the Client’s package during a paid term. Features marked “coming soon” or “beta” are provided as available, with no commitment to a release date.'],
+    ['Access and users', 'We grant the Client a non-exclusive, non-transferable right to use kX Vault for its internal business purposes during the subscription term, for the number of users subscribed. User accounts are personal and may not be shared. The Client is responsible for all activity under its accounts and for keeping login credentials secure. Adding users beyond the package range requires an upgrade to the next package, billed from the next invoice.'],
+    ['Add-ons and third-party services', 'ConnectX Pro and ConnectX Ultra connect kX Vault to third-party generative AI services. They include a built-in AI chat, subject to the Client’s package usage limits. As an option, the Client may connect its own generative AI service under a separate subscription governed by that provider’s terms; that provider’s tokens, usage and fees are the Client’s responsibility. SYN369 is not responsible for the availability, accuracy, pricing or data handling of third-party services.'],
+    ['Fees and payment', 'Fees are as stated in the Subscription Form, in USD unless agreed otherwise, and exclude Sales and Service Tax (SST) and other applicable taxes, which the Client will pay. Fees are invoiced in advance according to the payment mode selected and are payable within thirty (30) days of invoice. We may suspend access, after fourteen (14) days’ written notice, for any amount more than thirty (30) days overdue. Fees, including introductory prices, may be revised at renewal with at least thirty (30) days’ notice, unless a price commitment is recorded in the Special Conditions.'],
+    ['Term, renewal and cancellation', 'The subscription starts on the Start Date and renews automatically for successive periods matching the payment mode selected, on an anniversary renewal basis. Either party may cancel by written notice at least thirty (30) days before the next renewal date. Fees already paid are non-refundable unless required by law. The Basic package may be ended by either party at any time.'],
+    ['Acceptable use', 'The Client will not (a) upload unlawful, infringing or malicious content; (b) attempt to access other customers’ data, or probe, disrupt or reverse-engineer the platform; (c) resell or sublicense access; (d) overload or interfere with the Service, or scrape it by automated means; or (e) use the Service in breach of any applicable law.'],
+    ['Client data', 'All data, documents and content uploaded by the Client (“Client Data”) remain the property of the Client. The Client grants SYN369 a limited licence to host, process and back up Client Data solely to provide and support the Service. We do not sell Client Data or use it to train AI models for any other customer or party. The Client is responsible for the accuracy of Client Data and for having the right to upload it.'],
+    ['Data protection', 'Each party will comply with the Personal Data Protection Act 2010. For personal data within Client Data, the Client is the data user and SYN369 processes it on the Client’s behalf and instructions. We will notify the Client without undue delay on becoming aware of a security incident affecting Client Data.'],
+    ['Security', 'We maintain reasonable technical and organisational measures to protect Client Data, including a segregated workspace for each customer, role-based access controls, encryption in transit and at rest, and access logging. No system is free of all risk; the Client is responsible for the security of its own devices, networks and credentials.'],
+    ['Availability and support', 'We target 99.5% monthly availability, excluding planned maintenance (notified at least 48 hours in advance where practicable), urgent security work and events beyond our reasonable control, including failures of hosting, internet or third-party AI providers. This is a target, not a guarantee: downtime does not give rise to refunds or service credits unless stated in the Special Conditions. We back up Client Data daily. Support is provided by email, Monday to Friday, 9:00 a.m. to 6:00 p.m. Malaysia time, excluding public holidays.'],
+    ['Storage, data export and deletion', 'Each package includes the storage allocation stated at www.kxvault.com. If the Client exceeds it, we will notify the Client, who may buy additional storage or upgrade; we will not delete Client Data for exceeding the allocation. The Client may export its Client Data during the subscription and for thirty (30) days after it ends. After that period we will delete Client Data from active systems, and from backups in the ordinary course of backup rotation, unless the law requires us to retain it.'],
+    ['Intellectual property', 'kX Vault, including its software, design, documentation and improvements, belongs to SYN369 and its licensors. No rights are granted except as stated in these Terms. We may use feedback the Client provides to improve the Service.'],
+    ['Confidentiality', 'Each party will keep the other’s confidential information confidential, use it only for this agreement and disclose it only to personnel and advisers who need to know it. This obligation continues for three (3) years after the agreement ends.'],
+    ['AI outputs and disclaimer', 'Outputs generated by the Service, including CVs, documents and AI-assisted content, support the Client’s work. The Client is responsible for reviewing outputs before use, including in any tender or submission. Outputs are not legal, financial or other professional advice. Except as expressly stated in these Terms, the Service is provided “as is” and implied warranties are excluded to the extent permitted by law.'],
+    ['Limitation of liability', 'Neither party is liable for indirect or consequential loss, or for loss of profits, revenue, contracts or goodwill. Each party’s total liability under this agreement is limited to the fees paid or payable by the Client in the twelve (12) months before the event giving rise to the claim. These limits do not apply to the Client’s payment obligations, breach of confidentiality or liability that cannot be limited by law.'],
+    ['Indemnity', 'The Client will indemnify SYN369 against third-party claims arising from Client Data or the Client’s breach of clause 7. SYN369 will indemnify the Client against third-party claims that the Service, used as permitted, infringes intellectual property rights in Malaysia.'],
+    ['Suspension and termination', 'Either party may terminate by written notice if the other commits a material breach not remedied within thirty (30) days of notice, or becomes insolvent. We may suspend access immediately where necessary to prevent a security threat or serious misuse.'],
+    ['Changes to these Terms', 'We may update these Terms by giving at least thirty (30) days’ notice. Updated Terms apply from the next renewal unless an earlier change is required by law.'],
+    ['General', 'This agreement is governed by the laws of Malaysia. The parties will first try to resolve any dispute by good-faith negotiation for thirty (30) days. Any dispute not resolved will be finally settled by arbitration administered by the Asian International Arbitration Centre (AIAC) under its Arbitration Rules, seated in Kuala Lumpur and conducted in English. Neither party may assign this agreement without the other’s consent, except to an affiliate or successor. It is the entire agreement on its subject, and any change must be in writing signed by both parties, except updates under clause 19. Notices may be given by email to the contacts named in the Subscription Form. If any provision is found invalid or unenforceable, the rest of these Terms remains in effect.']
+  ];
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const termsList = $('#termsList');
+  const renderTerms = (q = '') => {
+    const rx = q ? new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi') : null;
+    termsList.innerHTML = TERMS.map(([h, b], i) => {
+      const hit = !rx || rx.test(h + ' ' + b); if (rx) rx.lastIndex = 0;
+      if (!hit) return '';
+      const hl = t => rx ? esc(t).replace(rx, '<mark>$1</mark>') : esc(t);
+      return `<details class="clause"${rx ? ' open' : ''}><summary>${i + 1}. ${hl(h)}</summary><p>${hl(b)}</p></details>`;
+    }).join('') || '<p class="hint">No clauses match your search.</p>';
+  };
+  renderTerms();
+  $('#termsSearch').addEventListener('input', e => renderTerms(e.target.value.trim()));
+  $('#expandAll').onclick = () => $$('details.clause').forEach(d => d.open = true);
+  $('#collapseAll').onclick = () => $$('details.clause').forEach(d => d.open = false);
+
+  /* ---------- Helpers ---------- */
+  const money2 = n => n.toLocaleString('en-US', { minimumFractionDigits: Math.round(n * 100) % 100 ? 2 : 0, maximumFractionDigits: 2 });
+  const fmt = n => 'USD ' + money2(n);
+  const fmtDate = v => v ? new Date(v + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '—';
+  const toast = (msg, bad) => { const t = $('#toast'); t.textContent = msg; t.classList.toggle('bad', !!bad); t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 3200); };
+  const pkg = () => $('input[name=package]:checked');
+  const pay = () => $('input[name=payMode]:checked');
+
+  /* ---------- Billing address toggle ---------- */
+  const sameAddr = $('#sameAddr'), billAddr = $('#billAddress');
+  const syncAddr = () => { billAddr.disabled = sameAddr.checked; billAddr.placeholder = sameAddr.checked ? 'Same as registered address' : 'Enter billing address'; if (sameAddr.checked) billAddr.value = ''; };
+  sameAddr.addEventListener('change', syncAddr);
+
+  /* ---------- Users range ---------- */
+  const users = $('#users');
+  const syncUsers = () => {
+    const p = pkg(); if (!p) return;
+    const min = +p.dataset.min, max = p.dataset.max ? +p.dataset.max : null;
+    users.min = min; max ? users.max = max : users.removeAttribute('max');
+    users.placeholder = max ? `${min}–${max}` : `${min}+`;
+    $('#usersHint').textContent = `Within selected package range (${max ? min + '–' + max : min + '+'} users).`;
+  };
+  const usersValid = () => {
+    const p = pkg(), v = +users.value;
+    if (!users.value || !Number.isInteger(v)) return false;
+    if (!p) return true;
+    return v >= +p.dataset.min && (!p.dataset.max || v <= +p.dataset.max);
+  };
+  const suggestPkg = () => {
+    const v = +users.value, p = pkg(); if (!v || !p || usersValid()) return;
+    const fit = $$('input[name=package]').find(r => v >= +r.dataset.min && (!r.dataset.max || v <= +r.dataset.max));
+    if (fit) $('#usersErr').textContent = `${v} users is outside this package. ${fit.closest('.opt').querySelector('b').textContent} covers ${fit.dataset.max ? fit.dataset.min + '–' + fit.dataset.max : fit.dataset.min + '+'} users.`;
+    else $('#usersErr').textContent = 'Minimum is 5 users.';
+  };
+
+  /* ---------- Pricing & payment schedule ---------- */
+  const myr = usd => 'RM ' + money2(usd * FX);
+  const dShort = d => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  const addMonths = (d, n) => { const x = new Date(d); const day = x.getDate(); x.setDate(1); x.setMonth(x.getMonth() + n); x.setDate(Math.min(day, new Date(x.getFullYear(), x.getMonth() + 1, 0).getDate())); return x; };
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+  const quote = () => {
+    const p = pkg(); if (!p) return null;
+    const m = pay(), months = m ? +m.dataset.months : 1;
+    const addSum = $$('input[name=addon]:checked').reduce((s, a) => s + +a.dataset.price, 0);
+    const base = p.dataset.price ? +p.dataset.price : 0;
+    const promo = PROMO_ON && p.dataset.promo === 'yes' && base > 0;
+    const extra = promo && m ? EXTRA[m.value] : 0;
+    const annual = extra > 0 && m.value === 'Yearly', quarterly = extra > 0 && m.value === 'Quarterly';
+    const pkgRate = promo ? base * (1 - PROMO_PCT) : base;
+    const invoice = pkgRate * months * (1 - extra) + addSum * months;
+    return { p, m, months, addSum, base, promo, extra, annual, quarterly, monthly: invoice / months, invoice, year1: invoice * 12 / months, stdInvoice: (base + addSum) * months };
+  };
+  let lastSchedule = [];
+  const renderSchedule = q => {
+    const el = $('#schedule');
+    lastSchedule = [];
+    if (!q) { el.innerHTML = '<p class="hint">Select a package in section B to see your payment schedule.</p>'; return; }
+    const sd = $('#startDate').value;
+    const pkgName = q.p.closest('.opt').querySelector('.o-body > b, .o-body b').textContent;
+    // Header: what this schedule is based on
+    const head = `<div class="sched-head">
+      <span><em>Package</em><b>${pkgName}</b>${q.promo ? ' <span class="badge promo">December promo</span>' : ''}</span>
+      <span><em>Users</em><b>${users.value || '—'}</b></span>
+      <span><em>Payment mode</em><b>${q.m ? q.m.value : 'Not chosen yet'}</b></span>
+      <span><em>Start date</em><b>${sd ? fmtDate(sd) : 'Not chosen yet'}</b></span>
+    </div>`;
+    if (!q.base) { el.innerHTML = head + '<p class="hint">Enterprise pricing is quoted separately. SYN369 will contact you with a payment schedule.</p>'; return; }
+    // No payment mode yet: compare the three options for this package
+    if (!q.m) {
+      const pkgRate = q.promo ? q.base * (1 - PROMO_PCT) : q.base;
+      const opts = [['Monthly', 1, 'month'], ['Quarterly', 3, 'quarter'], ['Yearly', 12, 'year']].map(([mode, mo, per]) => {
+        const ex = q.promo ? EXTRA[mode] : 0, inv = pkgRate * mo * (1 - ex) + q.addSum * mo, n = 12 / mo;
+        return `<tr class="pick" data-mode="${mode}" tabindex="0"><td><b>${mode}</b>${ex ? ` <span class="badge promo">extra ${ex * 100}% off</span>` : ''}</td><td class="num"><b>${fmt(inv)}</b> / ${per}</td><td class="num">${myr(inv)}</td><td class="num">${n}</td><td class="num"><b>${fmt(inv * n)}</b><br><small>${myr(inv * n)}</small></td></tr>`;
+      }).join('');
+      el.innerHTML = head + `<div class="sched-scroll"><table class="sched-table"><thead><tr><th>Payment mode</th><th class="num">Each payment (USD)</th><th class="num">MYR</th><th class="num">Payments in 12 months</th><th class="num">First 12 months</th></tr></thead><tbody>${opts}</tbody></table></div>
+        <p class="hint">Click a payment mode (or choose one in section C) to see the dated schedule.</p>`;
+      return;
+    }
+    // Payment mode chosen: dated schedule (assumes today if no start date yet)
+    const start = sd ? new Date(sd + 'T00:00:00') : new Date(new Date().setHours(0, 0, 0, 0)), n = 12 / q.months;
+    let rows = '';
+    for (let i = 0; i < n; i++) {
+      const from = addMonths(start, i * q.months), to = addDays(addMonths(start, (i + 1) * q.months), -1), due = addDays(from, 30);
+      lastSchedule.push({ invoice: i + 1, invoiceDate: iso(from), payBy: iso(due), periodFrom: iso(from), periodTo: iso(to), usd: q.invoice, myr: q.invoice * FX });
+      rows += `<tr><td>${i + 1}</td><td>${dShort(from)}</td><td>${dShort(from)} – ${dShort(to)}</td><td>${dShort(due)}</td><td class="num"><b>${fmt(q.invoice)}</b></td><td class="num">${myr(q.invoice)}</td></tr>`;
+    }
+    if ($('#ariaChk').checked) {
+      const ariaTxt = start > ARIA_END ? 'Trial period ended 28 Feb 2027' : `${dShort(start)} – ${dShort(ARIA_END)}`;
+      rows += `<tr class="free"><td>—</td><td colspan="3">Aria 3-month free trial (1 user) · ${ariaTxt}</td><td class="num">USD 0</td><td class="num">RM 0</td></tr>`;
+    }
+    rows += `<tr class="tot"><td colspan="4">Total for the first 12 months</td><td class="num">${fmt(q.year1)}</td><td class="num">${myr(q.year1)}</td></tr>`;
+    const next = addMonths(start, 12), per = { Monthly: 'month', Quarterly: 'quarter', Yearly: 'year' }[q.m.value];
+    rows += q.promo
+      ? `<tr class="after"><td colspan="6">From ${dShort(next)} the December launch promo price ends and the standard price applies: ${fmt(q.stdInvoice)} (${myr(q.stdInvoice)}) per ${per}. Prices may be revised at renewal with 30 days’ notice.</td></tr>`
+      : `<tr class="after"><td colspan="6">Renews from ${dShort(next)} at ${fmt(q.stdInvoice)} (${myr(q.stdInvoice)}) per ${per}, unless revised at renewal with 30 days’ notice.</td></tr>`;
+    el.innerHTML = head + (sd ? '' : '<p class="hint tight">Dates below assume you start today. Choose a start date in section C to confirm them.</p>') + `<div class="sched-scroll"><table class="sched-table"><thead><tr><th>#</th><th>Invoice date</th><th>Period covered</th><th>Pay by</th><th class="num">USD</th><th class="num">MYR</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  };
+  const renderPrices = () => {
+    $$('input[name=package]').forEach(r => {
+      if (!r.dataset.price || r.dataset.promo) return;
+      const b = +r.dataset.price;
+      r.closest('.opt').querySelector('.o-price').innerHTML = `<b>${b}</b><small>/ month · RM ${(b * FX).toLocaleString('en-US')}</small><span class="badge">Introductory Price</span>`;
+    });
+    const promoRadio = $('input[name=package][data-promo]');
+    $('#promoOpt').hidden = !PROMO_ON;
+    if (!PROMO_ON) promoRadio.checked = false;
+    $('#pbDays').textContent = Math.max(0, Math.ceil((PROMO_END - new Date()) / 864e5));
+    // Promo price tiles: one per payment mode
+    const base = +promoRadio.dataset.price, rate = base * (1 - PROMO_PCT);
+    const money = n => n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+    $('#promoTiles').innerHTML = [['Monthly', 1, 'month'], ['Quarterly', 3, 'quarter'], ['Yearly', 12, 'year']].map(([mode, mo, per]) => {
+      const yearly = mode === 'Yearly', ex = EXTRA[mode], std = base * mo, amt = rate * mo * (1 - ex), save = std - amt;
+      const tag = yearly ? `Best value · extra ${ex * 100}% off` : ex ? `Extra ${ex * 100}% off` : '';
+      return `<span class="pr-tile${yearly ? ' best' : ''}${ex && !yearly ? ' extra' : ''}" data-mode="${mode}" role="button" tabindex="0">
+        ${tag ? `<span class="t-best">${tag}</span>` : ''}
+        <span class="t-mode">${mode}</span>
+        <s>USD ${money(std)}</s>
+        <span class="t-usd">USD ${money(amt)} <small>/ ${per}</small></span>
+        <span class="t-myr">RM ${money(amt * FX)} / ${per}</span>
+        ${mo > 1 ? `<span class="t-eff">= USD ${money(amt / mo)} (RM ${money(amt / mo * FX)}) a month</span>` : '<span class="t-eff">Billed every month</span>'}
+        <span class="t-save">You save USD ${money(save)} (RM ${money(save * FX)}) · ${Math.round(save / std * 1000) / 10}% off</span>
+      </span>`;
+    }).join('');
+  };
+  // Clicking a promo tile picks the promo package and that payment mode
+  const pickTile = tile => {
+    const r = $(`input[name=payMode][value=${tile.dataset.mode}]`);
+    r.checked = true; r.dispatchEvent(new Event('change', { bubbles: true }));
+  };
+  document.addEventListener('click', e => { const t = e.target.closest('.pr-tile'); if (t) setTimeout(() => pickTile(t), 0); const r = e.target.closest('#schedule tr.pick'); if (r) pickTile(r); });
+  document.addEventListener('keydown', e => { const t = e.target.closest && e.target.closest('.pr-tile'); if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); const pr = $('input[name=package][data-promo]'); pr.checked = true; pr.dispatchEvent(new Event('change', { bubbles: true })); pickTile(t); } });
+  const syncTiles = () => { const m = pay(), on = promoPicked(); $$('.pr-tile').forEach(t => t.classList.toggle('sel', on && !!m && m.value === t.dataset.mode)); };
+  const promoPicked = () => PROMO_ON && !!pkg() && pkg().dataset.promo === 'yes';
+  const syncAria = () => {
+    const on = promoPicked();
+    $('#ariaOpt').hidden = $('#ariaNote').hidden = !on;
+    if (!on) $('#ariaChk').checked = false;
+    $('#yrTag').hidden = $('#qtrTag').hidden = !on;
+    $('#ariaConfirm').hidden = !$('#ariaChk').checked; if (!$('#ariaChk').checked) $('#ariaOwnAI').checked = false; $('#ariaConfirm').classList.remove('bad'); };
+  const ariaOk = () => !$('#ariaChk').checked || $('#ariaOwnAI').checked;
+
+  /* ---------- Summary ---------- */
+  const update = () => {
+    const p = pkg(), m = pay();
+    const addons = $$('input[name=addon]:checked');
+    $('#sPkg').textContent = p ? p.closest('.opt').querySelector('.o-body b').textContent : '—';
+    $('#sAdd').textContent = addons.length ? addons.map(a => a.value).join(', ') : 'None';
+    $('#sUsers').textContent = users.value ? users.value : '—';
+    $('#sPay').textContent = m ? m.value : '—';
+    $('#sStart').textContent = fmtDate($('#startDate').value);
+    const q = quote();
+    $('#sPromoRow').hidden = !(q && q.promo);
+    $('#sTotalMyr').textContent = '';
+    $('#sCycleLbl').textContent = m ? { Monthly: 'Invoiced monthly', Quarterly: 'Invoiced quarterly (3 months)', Yearly: 'Invoiced yearly (12 months)' }[m.value] : 'Amount per invoice';
+    if (!q) { $('#sMonthly').textContent = '—'; $('#sYear').textContent = '—'; $('#sTotal').textContent = '—'; $('#sNote').textContent = 'Select a package and payment mode'; }
+    else if (!q.base) {
+      $('#sMonthly').textContent = q.addSum ? 'Custom + ' + fmt(q.addSum) : 'Custom';
+      $('#sYear').textContent = 'Custom';
+      $('#sTotal').textContent = 'Custom quote'; $('#sNote').textContent = 'Our team will contact you with Enterprise pricing';
+    } else {
+      $('#sMonthly').innerHTML = (q.promo ? `<s>${fmt(q.base + q.addSum)}</s>` : '') + fmt(q.monthly) + `<small>${myr(q.monthly)}</small>`;
+      if (q.promo) $('#sPromo').innerHTML = '−50% on Pack #1, 12 months' + (q.annual ? '<small>+ extra −10% for paying yearly</small>' : q.quarterly ? '<small>+ extra −5% for paying quarterly</small>' : '');
+      $('#sYear').innerHTML = fmt(q.year1) + `<small>${myr(q.year1)}</small>`;
+      $('#sTotal').textContent = fmt(q.invoice);
+      $('#sTotalMyr').textContent = myr(q.invoice);
+      $('#sNote').textContent = m ? 'Excl. SST · invoiced in advance' : 'Choose a payment mode to see the invoice amount';
+    }
+    renderSchedule(q);
+    syncTiles();
+    // Price on each payment-mode option (reflects launch promo + add-ons)
+    $('#promoStrip').hidden = !(q && q.promo);
+    $$('.mode-price').forEach(el => {
+      if (!q || !q.base) { el.textContent = ''; return; }
+      const mode = el.dataset.mode, mo = { Monthly: 1, Quarterly: 3, Yearly: 12 }[mode];
+      const pkgRate = q.promo ? q.base * (1 - PROMO_PCT) : q.base;
+      const amt = pkgRate * mo * (q.promo ? 1 - EXTRA[mode] : 1) + q.addSum * mo;
+      const per = { Monthly: 'month', Quarterly: 'quarter', Yearly: 'year' }[mode];
+      el.innerHTML = (q.promo ? `<s>${fmt((q.base + q.addSum) * mo)}</s>` : '') + `<strong>${fmt(amt)}</strong> / ${per}<br>${myr(amt)}`;
+    });
+    // Renewal hint
+    const sd = $('#startDate').value;
+    if (sd && m) {
+      const d = new Date(sd + 'T00:00:00'); d.setMonth(d.getMonth() + +m.dataset.months);
+      $('#renewHint').textContent = `First renewal: ${d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`;
+    } else $('#renewHint').innerHTML = '&nbsp;';
+    $('#specialCount').textContent = $('#special').value.length;
+    progress();
+  };
+
+  /* ---------- Validation ---------- */
+  const fieldOk = el => {
+    if (el.disabled) return true;
+    if (el === users) return usersValid();
+    if (el.type === 'url' && el.value && !/^https?:\/\/\S+\.\S+/.test(el.value)) return false;
+    return el.checkValidity() && (!el.required || el.value.trim() !== '');
+  };
+  const mark = (el, ok) => el.closest('.field')?.classList.toggle('invalid', !ok);
+  const required = () => $$('#subForm input[required], #subForm textarea[required]');
+  const stepChecks = {
+    A: () => $$('#secA [required]').every(fieldOk) && fieldOk($('#billEmail')) && fieldOk($('#website')) && (sameAddr.checked || billAddr.value.trim()),
+    B: () => !!pkg(),
+    C: () => !!pay() && usersValid() && !!$('#startDate').value,
+    D: () => !!pkg() && ariaOk(), // optional section: completed once a package is chosen
+    E: () => false, // optional section: never shown as completed
+    Pay: () => !!pkg() && !!pkg().dataset.price && !!pay() && !!$('#startDate').value, // dated schedule is showing
+    Terms: () => fieldOk($('#clientInitials')),
+    F: () => $('#agree').checked && $$('#secF [required]').every(fieldOk) && sig.has
+  };
+  const progress = () => {
+    const items = [...required(), 'pkg', 'pay', 'agree', 'sig'];
+    const done = items.filter(i => i === 'pkg' ? pkg() : i === 'pay' ? pay() : i === 'agree' ? $('#agree').checked : i === 'sig' ? sig.has : fieldOk(i)).length;
+    const pct = Math.round(done / items.length * 100);
+    $('#progBar').style.width = pct + '%'; $('#progTxt').textContent = pct + '%';
+    $$('.stepper a').forEach(a => a.classList.toggle('done', stepChecks[a.dataset.step]()));
+  };
+
+  const validateAll = () => {
+    let first = null;
+    const flag = (el, ok) => { if (!ok && !first) first = el; };
+    [...required(), $('#billEmail'), $('#website')].forEach(el => { const ok = fieldOk(el); mark(el, ok); flag(el, ok); });
+    if (!sameAddr.checked && !billAddr.value.trim()) { flag(billAddr, false); }
+    const pOk = !!pkg(); $('#pkgErr').style.display = pOk ? 'none' : 'block'; flag($('#secB'), pOk);
+    const aiOk = ariaOk(); $('#ariaConfirm').classList.toggle('bad', !aiOk); flag($('#ariaConfirm'), aiOk);
+    const mOk = !!pay(); $('#payErr').style.display = mOk ? 'none' : 'block'; flag($('#secC'), mOk);
+    if (!usersValid()) suggestPkg();
+    const aOk = $('#agree').checked; $('#agreeBox').classList.toggle('invalid', !aOk); flag($('#agreeBox'), aOk);
+    $('#sigWrap').classList.toggle('invalid', !sig.has); $('#sigErr').style.display = sig.has ? 'none' : 'inline'; flag($('#sigWrap'), sig.has);
+    if (first) { first.scrollIntoView({ behavior: 'smooth', block: 'center' }); if (first.focus) setTimeout(() => first.focus({ preventScroll: true }), 400); }
+    return !first;
+  };
+
+  form.addEventListener('input', e => { if (e.target.closest('.field.invalid')) mark(e.target, fieldOk(e.target)); update(); save(); });
+  form.addEventListener('change', e => {
+    if (e.target.name === 'package') { syncUsers(); $('#pkgErr').style.display = 'none'; if (users.value) mark(users, usersValid()); }
+    if (e.target.name === 'payMode') $('#payErr').style.display = 'none';
+    if (e.target.id === 'agree') $('#agreeBox').classList.remove('invalid');
+    if (e.target.id === 'ariaChk' || e.target.name === 'package') syncAria();
+    if (e.target.id === 'ariaOwnAI') $('#ariaConfirm').classList.remove('bad');
+    update(); save();
+  });
+  form.addEventListener('focusout', e => { const el = e.target; if (el.matches('input, textarea') && (el.value || el.closest('.field.invalid'))) { mark(el, fieldOk(el)); if (el === users && !usersValid()) suggestPkg(); } });
+
+  /* ---------- Stepper active state ---------- */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const id = e.target.id.replace('sec', ''); $$('.stepper a').forEach(a => a.classList.toggle('active', a.dataset.step === id)); } }), { rootMargin: '-45% 0px -50% 0px' });
+  $$('section.card[id^=sec]').forEach(s => io.observe(s));
+
+  /* ---------- Signature pad ---------- */
+  const canvas = $('#sigPad'), ctx = canvas.getContext('2d');
+  const sig = { has: false, drawing: false, data: null };
+  const sizeCanvas = () => {
+    const r = canvas.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+    const keep = sig.has ? canvas.toDataURL() : null;
+    canvas.width = r.width * dpr; canvas.height = r.height * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.lineWidth = 2.2; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#1c1250';
+    if (keep) loadSig(keep);
+  };
+  const loadSig = url => { const img = new Image(); img.onload = () => { const r = canvas.getBoundingClientRect(); ctx.drawImage(img, 0, 0, r.width, r.height); }; img.src = url; };
+  const pos = e => { const r = canvas.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  canvas.addEventListener('pointerdown', e => { sig.drawing = true; canvas.setPointerCapture(e.pointerId); ctx.beginPath(); ctx.moveTo(...pos(e)); });
+  canvas.addEventListener('pointermove', e => { if (!sig.drawing) return; ctx.lineTo(...pos(e)); ctx.stroke(); if (!sig.has) { sig.has = true; $('#sigPh').hidden = true; } });
+  const endDraw = () => { if (!sig.drawing) return; sig.drawing = false; if (sig.has) { $('#sigWrap').classList.remove('invalid'); $('#sigErr').style.display = 'none'; update(); save(); } };
+  canvas.addEventListener('pointerup', endDraw); canvas.addEventListener('pointercancel', endDraw);
+  $('#sigClear').onclick = () => { const r = canvas.getBoundingClientRect(); ctx.clearRect(0, 0, r.width, r.height); sig.has = false; $('#sigPh').hidden = false; update(); save(); };
+  window.addEventListener('resize', sizeCanvas);
+
+  /* ---------- Company stamp ---------- */
+  let stampData = null;
+  const showStamp = d => { stampData = d; $('#stampImg').src = d || ''; $('#stampImg').hidden = !d; $('#stampClear').hidden = !d; };
+  $('#stamp').addEventListener('change', e => {
+    const f = e.target.files[0]; if (!f) return;
+    if (f.size > 1.5e6) { toast('Stamp image must be under 1.5 MB.', true); return; }
+    const rd = new FileReader(); rd.onload = () => { showStamp(rd.result); save(); }; rd.readAsDataURL(f);
+  });
+  $('#stampClear').onclick = () => { showStamp(null); $('#stamp').value = ''; save(); };
+
+  /* ---------- Draft save / restore ---------- */
+  const collect = () => {
+    const d = {};
+    $$('#subForm input, #subForm textarea').forEach(el => {
+      if (!el.name || el.type === 'file') return;
+      if (el.type === 'radio') { if (el.checked) d[el.name] = el.value; }
+      else if (el.type === 'checkbox') { if (el.name === 'addon') { (d.addons ||= []); if (el.checked) d.addons.push(el.value); } else d[el.name] = el.checked; }
+      else d[el.name] = el.value;
+    });
+    d.signature = sig.has ? canvas.toDataURL('image/png') : null;
+    d.companyStamp = stampData;
+    return d;
+  };
+  let saveT;
+  const save = () => { clearTimeout(saveT); saveT = setTimeout(() => { try { localStorage.setItem(STORE, JSON.stringify(collect())); $('#savedMsg').textContent = '✓ Draft saved in this browser · ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); } catch (_) {} }, 400); };
+  const restore = () => {
+    let d; try { d = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (_) {}
+    if (!d) return false;
+    $$('#subForm input, #subForm textarea').forEach(el => {
+      if (!el.name || el.type === 'file') return;
+      if (el.type === 'radio') el.checked = d[el.name] === el.value;
+      else if (el.type === 'checkbox') el.checked = el.name === 'addon' ? (d.addons || []).includes(el.value) : !!d[el.name];
+      else if (d[el.name] != null) el.value = d[el.name];
+    });
+    if (d.signature) { sig.has = true; $('#sigPh').hidden = true; sig.data = d.signature; }
+    if (d.companyStamp) showStamp(d.companyStamp);
+    return true;
+  };
+
+  /* ---------- Actions ---------- */
+  $('#submitBtn').onclick = () => {
+    if (!validateAll()) { toast('Please complete the highlighted fields.', true); return; }
+    $('#doneTitle').textContent = `Thank you, ${$('#signName').value.trim().split(/\s+/)[0]}!`;
+    $('#doneText').innerHTML = `Thank you for subscribing to kX Vault on behalf of <b>${esc($('#companyName').value.trim())}</b>. Our team will reach out to you at <b>${esc($('#contactEmail').value.trim())}</b> shortly to arrange your <b>setup, onboarding and billing</b>.`;
+    $('#doneModal').classList.add('show');
+  };
+  $('#closeModal').onclick = () => $('#doneModal').classList.remove('show');
+  $('#doneModal').addEventListener('click', e => { if (e.target.id === 'doneModal') e.target.classList.remove('show'); });
+  const doPrint = () => { $('#doneModal').classList.remove('show'); $$('details.clause').forEach(d => d.open = true); setTimeout(() => window.print(), 50); };
+  $('#printBtn').onclick = doPrint; $('#dlPdf').onclick = doPrint;
+  $('#dlJson').onclick = () => {
+    const d = collect(); d.submittedAt = new Date().toISOString(); d.monthlyTotal = $('#sMonthly').textContent; d.invoiceAmount = $('#sTotal').textContent;
+    const q = quote();
+    if (q && q.base) d.pricing = { launchPromo: q.promo, annualExtraDiscount: q.annual, quarterlyExtraDiscount: q.quarterly, monthlyRateUSD: q.monthly, invoiceUSD: q.invoice, invoiceMYR: q.invoice * FX, first12MonthsUSD: q.year1, first12MonthsMYR: q.year1 * FX, exchangeRate: `RM ${FX} = USD 1` };
+    d.paymentSchedule = lastSchedule;
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 2)], { type: 'application/json' }));
+    a.download = `kxvault-subscription-${($('#companyName').value || 'client').replace(/[^a-z0-9]+/gi, '-').toLowerCase()}.json`;
+    a.click(); URL.revokeObjectURL(a.href);
+  };
+  $('#resetBtn').onclick = () => {
+    if (!confirm('Clear all fields and the saved draft?')) return;
+    try { localStorage.removeItem(STORE); } catch (_) {} form.reset(); $('#sigClear').click(); showStamp(null);
+    $$('.invalid').forEach(el => el.classList.remove('invalid')); $$('.err').forEach(e => e.style.display = '');
+    init(); $('#savedMsg').textContent = ''; toast('Form cleared.');
+  };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#doneModal').classList.remove('show'); });
+
+  /* ---------- Init ---------- */
+  const init = () => {
+    if (!$('#formDate').value) $('#formDate').value = today;
+    if (!$('#signDate').value) $('#signDate').value = today;
+    $('#startDate').min = today;
+    renderPrices(); syncAddr(); syncUsers(); syncAria(); update();
+  };
+  const had = restore();
+  sizeCanvas(); if (sig.data) loadSig(sig.data);
+  init();
+  if (had) toast('Your saved draft has been restored.');
+})();
+</script>
+</body>
+</html>
